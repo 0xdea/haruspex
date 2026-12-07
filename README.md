@@ -139,16 +139,16 @@ This project's development has been supported by the following organizations:
 
 ## TODO
 
-- Add a Semgrep CI regression test to make sure the percentage of parsed lines doesn't decrease.
-- Make pseudocode of Rust binaries parsable again with IDA 9.5, which wraps some demangled Rust names (e.g., trait
-  implementations such as `<char as core::fmt::Display>::fmt`) and types (e.g., `&str`) in backticks.
 - Use the `.cpp` extension instead of `.c` to output pseudocode (see
   this [issue](https://github.com/0xdea/semgrep-rules/issues/12))?
-- Allow choosing which architecture to analyze in universal (fat) Mach-O binaries, since IDA picks one in batch mode
-  (e.g., IDA 9.5 picks arm64e where IDA 9.4 picked x86_64).
+- Make pseudocode of Rust binaries parsable again with IDA 9.5, which wraps some demangled Rust names (e.g., trait
+  implementations such as `<char as core::fmt::Display>::fmt`) and types (e.g., `&str`) in backticks.
 - Implement serialized output to facilitate automated parsing and analysis.
 - Integrate with Semgrep scanning (see <https://github.com/0xdea/semgrep-rules>).
 - Integrate with weggli scanning (see <https://github.com/0xdea/weggli-patterns>).
+- Add a Semgrep CI regression test to make sure the percentage of parsed lines doesn't decrease.
+- Allow choosing which architecture to analyze in universal (fat) Mach-O binaries, since IDA picks one in batch mode
+  (blocked by an IDA 9.5 bug, see <https://github.com/idalib-rs/idalib/issues/97>).
 - Improve decompiler output in the style of [HexRaysPyTools](https://github.com/igogo-x86/HexRaysPyTools)
   and [abyss](https://github.com/patois/abyss).
 - Implement parallel analysis (see <https://github.com/fugue-re/fugue-mptp>).
